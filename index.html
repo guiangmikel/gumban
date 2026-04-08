@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio | Home</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio | Home</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <style>
+    /* ===== MENU BUTTON ===== */
+    .menu-toggle {
+      display: none;
+      font-size: 1.8rem;
+      cursor: pointer;
+      color: #fff;
+    }
+
+    /* ===== MOBILE NAV ===== */
+    @media (max-width: 768px) {
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        width: 100%;
+        flex-direction: column;
+        text-align: center;
+        display: none;
+        background: rgba(0,0,0,0.9);
+        margin-top: 10px;
+        padding: 15px 0;
+        border-radius: 10px;
+      }
+
+      .nav-links li {
+        margin: 10px 0;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+
+  <nav>
+    <div class="logo">MyPortfolio</div>
+
+```
+<!-- MENU BUTTON -->
+<div class="menu-toggle" id="menu-toggle">
+  ☰
+</div>
+
+<!-- NAV LINKS -->
+<ul class="nav-links" id="nav-links">
+  <li><a href="index.html">Home</a></li>
+  <li><a href="about.html">About</a></li>
+  <li><a href="skills.html">Skills</a></li>
+  <li><a href="projects.html">Projects</a></li>
+  <li><a href="gallery.html">Gallery</a></li>
+  <li><a href="contact.html">Contact</a></li>
+</ul>
+```
+
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+
+  <section class="hero">
+    <h1>Hello, I'm Charles P. Gumban</h1>
+    <p>Web Developer | Designer | Tech Enthusiast</p>
+    <a href="contact.html" class="cta-btn">Hire Me</a>
+  </section>
+
+  <!-- ===== JAVASCRIPT ===== -->
+
+  <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
+  </script>
+
+</body>
+</html>
+
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Hello, I'm charles P. gumban</h1>
+    <p>Web Developer | Designer | Tech Enthusiast</p>
+    <a href="contact.html" class="cta-btn">Hire Me</a>
+  </section>
+</body>
+</html>
